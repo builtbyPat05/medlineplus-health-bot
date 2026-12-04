@@ -1,0 +1,8 @@
+setting,mean_accuracy,std_accuracy,runs,mean_model_calls
+baseline,60.0,8.66,3,2.25
+temperature_0,61.67,10.41,3,2.23
+temperature_08,55.0,5.0,3,2.27
+top_k_1,61.67,7.64,3,2.23
+prompt_brief,65.0,13.23,3,2.28
+no_retrieval,88.33,2.89,3,1
+no_reflection,48.33,2.89,3,1
